@@ -1,0 +1,9 @@
+void main() {
+  var fungsiLambda = () => print('Demo fungsi tanpa nama (anonymous function)');
+  fungsiLambda();
+
+  var add = (double a, double b) => a + b;
+
+  var result = add(34, 18);
+  print('Nilai variabel result: $result');
+}
